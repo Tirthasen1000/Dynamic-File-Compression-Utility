@@ -1,0 +1,12 @@
+
+==============================
+COMPRESSION REPORT
+==============================
+
+Original Size     : 15656 bits
+
+Compressed Size   : 8698 bits
+
+Compression Ratio : 0.56
+
+Space Saved       : 44.44%
